@@ -1,1 +1,1 @@
-Welcome to the mcbans wiki!
+Análisis estadístico de los datos que arroja la interacción entre jugadores y servidores el juego Minecraft desde la perspectiva de las infracciones que se comenten en el juego, las denuncias y las penalizaciones.

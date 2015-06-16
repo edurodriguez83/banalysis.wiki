@@ -8,5 +8,3 @@ Análisis estadístico de los datos que arroja la interacción entre jugadores y
 4. [Desarrollo](4.Desarrollo)
 5. [Conclusiones](5.Conclusiones)
 6. [Instrucciones](6.Instrucciones)
-
-Captura de pantalla 2015-05-26 a la(s) 21.18.09
